@@ -4,6 +4,14 @@ A lightweight message queue on [Turso](https://github.com/tursodatabase/turso).
 
 ## Quick Start
 
+### Install
+
+```shell
+uv add turso-mq
+```
+
+### Script Example
+
 ```python
 import asyncio
 import os
